@@ -1,0 +1,10 @@
+AI Spam Detection - Evaluation Results\nTotal records: 5574\nTraining records: 4459\nTesting records: 1115\nAccuracy: 97.9372%\n\nClassification report:\n              precision    recall  f1-score   support
+
+         ham     0.9927    0.9834    0.9880       966
+        spam     0.8987    0.9530    0.9251       149
+
+    accuracy                         0.9794      1115
+   macro avg     0.9457    0.9682    0.9566      1115
+weighted avg     0.9801    0.9794    0.9796      1115
+\nConfusion matrix (rows=true, columns=predicted; labels ham, spam):\n[[950  16]
+ [  7 142]]\n
